@@ -404,7 +404,7 @@ footer{background:var(--clay-dark);border-top:1px solid rgba(255,241,166,.14);pa
       <div class="btns">
         <a class="btn btn-accent" href="#projects">View My Work
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-ghost" href="https://aicareer-intelligence-platform.vercel.app/home" target="_blank" rel="noopener">Live AI Project
+        <a class="btn btn-ghost" href="https://clientflow-ai-crm-nine.vercel.app/" target="_blank" rel="noopener">Live AI Project — ClientFlow
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
         <a class="btn btn-ghost" href="SAI_PUNITH_K_R.pdf" download="Sai_Punith_KR_Resume.pdf">Download Resume
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14"/></svg></a>
@@ -572,6 +572,42 @@ footer{background:var(--clay-dark);border-top:1px solid rgba(255,241,166,.14);pa
     <article class="proj reveal">
       <div class="proj-top">
         <div class="badges">
+          <span class="pbadge pb-live">★ Featured Project</span>
+          <span class="pbadge pb-live">● Live &amp; Deployed</span>
+          <span class="pbadge pb-ai">AI CRM SaaS</span>
+          <span class="pbadge pb-fs">Full Stack</span>
+        </div>
+        <div class="plinks">
+          <a class="plink plink-live" href="https://clientflow-ai-crm-nine.vercel.app/" target="_blank" rel="noopener">Live Demo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+        </div>
+      </div>
+      <h3>ClientFlow — Multi-Tenant AI CRM</h3>
+      <div class="case">
+        <div><h4>The Problem</h4><p>Agencies and freelancers lose leads in spreadsheets and scattered inboxes — follow-ups slip, pipelines are invisible, and invoicing lives in yet another tool.</p></div>
+        <div><h4>What I Built</h4><p>A live multi-tenant SaaS CRM with <strong>workspace isolation and RBAC</strong>, a drag-and-drop pipeline, clients and invoices, <strong>AI lead scoring</strong>, and AI-drafted follow-up emails and WhatsApp messages — <strong>deployed and usable end-to-end</strong>.</p></div>
+        <div><h4>What's Next</h4><p>Phase 2 expands the live product with <strong>RAG over client data</strong> (pgvector) so teams can ask questions across their own records, plus Prisma + PostgreSQL depth, Redis/BullMQ background jobs, webhooks, Razorpay subscription billing, and Playwright end-to-end tests.</p></div>
+      </div>
+      <ul class="feats">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Multi-tenant workspaces with RBAC</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Drag-and-drop leads pipeline</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>AI lead scoring &amp; prioritisation</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>AI follow-ups — email &amp; WhatsApp drafts</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Clients, invoices &amp; analytics</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>RAG chat over client data (pgvector) — Phase 2</li>
+      </ul>
+      <div class="stack">
+        <span class="stk">Next.js</span><span class="stk">TypeScript</span><span class="stk">Node.js</span>
+        <span class="stk">PostgreSQL</span><span class="stk">Prisma</span><span class="stk">pgvector</span>
+        <span class="stk">Vercel AI SDK</span><span class="stk">Redis + BullMQ</span><span class="stk">Webhooks</span>
+        <span class="stk">Razorpay</span><span class="stk">Tailwind CSS</span><span class="stk">Playwright</span>
+        <span class="stk">Docker</span><span class="stk">GitHub Actions</span>
+      </div>
+    </article>
+
+    <article class="proj reveal" style="margin-top:1.25rem">
+      <div class="proj-top">
+        <div class="badges">
           <span class="pbadge pb-ai">AI Platform</span>
           <span class="pbadge pb-live">● Live &amp; Deployed</span>
           <span class="pbadge pb-fs">Full Stack</span>
@@ -656,41 +692,6 @@ footer{background:var(--clay-dark);border-top:1px solid rgba(255,241,166,.14);pa
         </div>
       </article>
     </div>
-
-    <article class="proj reveal" style="margin-top:1.25rem">
-      <div class="proj-top">
-        <div class="badges">
-          <span class="pbadge pb-live">● Live &amp; Deployed</span>
-          <span class="pbadge pb-ai">AI CRM SaaS</span>
-          <span class="pbadge pb-fs">Full Stack</span>
-        </div>
-        <div class="plinks">
-          <a class="plink plink-live" href="https://clientflow-ai-crm-nine.vercel.app/" target="_blank" rel="noopener">Live Demo
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
-        </div>
-      </div>
-      <h3>ClientFlow — Multi-Tenant AI CRM</h3>
-      <div class="case">
-        <div><h4>The Problem</h4><p>Agencies and freelancers lose leads in spreadsheets and scattered inboxes — follow-ups slip, pipelines are invisible, and invoicing lives in yet another tool.</p></div>
-        <div><h4>What I Built</h4><p>A live multi-tenant SaaS CRM with <strong>workspace isolation and RBAC</strong>, a drag-and-drop pipeline, clients and invoices, <strong>AI lead scoring</strong>, and AI-drafted follow-up emails and WhatsApp messages — <strong>deployed and usable end-to-end</strong>.</p></div>
-        <div><h4>What's Next</h4><p>Phase 2 expands the live product with <strong>RAG over client data</strong> (pgvector) so teams can ask questions across their own records, plus Prisma + PostgreSQL depth, Redis/BullMQ background jobs, webhooks, Razorpay subscription billing, and Playwright end-to-end tests.</p></div>
-      </div>
-      <ul class="feats">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Multi-tenant workspaces with RBAC</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Drag-and-drop leads pipeline</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>AI lead scoring &amp; prioritisation</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>AI follow-ups — email &amp; WhatsApp drafts</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>Clients, invoices &amp; analytics</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>RAG chat over client data (pgvector) — Phase 2</li>
-      </ul>
-      <div class="stack">
-        <span class="stk">Next.js</span><span class="stk">TypeScript</span><span class="stk">Node.js</span>
-        <span class="stk">PostgreSQL</span><span class="stk">Prisma</span><span class="stk">pgvector</span>
-        <span class="stk">Vercel AI SDK</span><span class="stk">Redis + BullMQ</span><span class="stk">Webhooks</span>
-        <span class="stk">Razorpay</span><span class="stk">Tailwind CSS</span><span class="stk">Playwright</span>
-        <span class="stk">Docker</span><span class="stk">GitHub Actions</span>
-      </div>
-    </article>
   </div>
 </section>
 
@@ -827,9 +828,9 @@ footer{background:var(--clay-dark);border-top:1px solid rgba(255,241,166,.14);pa
           <span><b>GitHub</b></span>
           <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
         </a>
-        <a class="clink" href="https://aicareer-intelligence-platform.vercel.app/home" target="_blank" rel="noopener">
+        <a class="clink" href="https://clientflow-ai-crm-nine.vercel.app/" target="_blank" rel="noopener">
           <span class="clink-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 4.6 4.6 1.4-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2z"/></svg></span>
-          <span><b>Live AI Project</b></span>
+          <span><b>Live AI Project — ClientFlow</b></span>
           <span class="arr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></span>
         </a>
       </nav>
